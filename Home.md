@@ -1,5 +1,6 @@
 Возвращает скидки по игре   
-`{
+```
+{
   name: 'The Division 2 – Ultimate Edition',
   release_date: '2019-03-15T00:00:00Z',
   regular_price: 7899,
@@ -22,5 +23,6 @@
   sale_price: 1999,
   sale_start_date: '2019-09-18T00:00:00Z',
   sale_end_date: '2019-10-02T22:59:00Z'
-}`
+}
+````
 
